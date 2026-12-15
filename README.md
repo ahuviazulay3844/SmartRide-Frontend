@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/1e423f95-8af3-4239-8bb7-d0af02f0d540"><img src="docs/media/preview.gif" width="820" alt="CityCar preview - click to watch with sound"></a>
+  <a href="https://ahuviazulay3844.github.io/portfolio/media/smartride-demo.mp4"><img src="docs/media/preview.gif" width="820" alt="CityCar preview - click to watch with sound"></a>
 </p>
 
 <h3 align="center">👇 הסרטון המלא עם קריינות (3 דקות) · לחצו ▶ להפעלה</h3>
